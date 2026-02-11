@@ -1,0 +1,29 @@
+frame_width: 1280
+frame_height: 720
+target_fps: 8
+min_scene_hold_seconds: 2.5
+switch_threshold: 0.08
+display_preview: false
+
+obs:
+  enabled: false
+  host: localhost
+  port: 4455
+  password: ""
+
+weights:
+  motion: 0.45
+  sharpness: 0.25
+  activity: 0.20
+  field_coverage: 0.10
+
+cameras:
+  - name: cam_wide
+    source: "0"
+    scene: "Wide"
+  - name: cam_pitch
+    source: "1"
+    scene: "Pitch"
+  - name: cam_crowd
+    source: "2"
+    scene: "Crowd"
