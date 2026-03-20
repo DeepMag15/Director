@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trend Pulse | Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Orbitron:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="dashboard">
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="logo"><span>●</span> TREND <strong>PULSE</strong></div>
+      <p class="menu-head">Main</p>
+      <a class="active">🔥 Trending Videos <b>120</b></a>
+      <a>📱 Trending Shorts <b>99</b></a>
+      <a>📊 Trend Charts</a>
+      <a>📺 Top Channels</a>
+      <a>🔖 Bookmarks</a>
+      <p class="menu-head">Categories</p>
+      <div id="categoryMenu" class="category-list"></div>
+    </aside>
+
+    <main class="content">
+      <header class="dashboard-header">
+        <h1>🔥 Trending Videos</h1>
+        <div class="filters">
+          <select id="regionSelect"></select>
+          <select id="categorySelect"></select>
+          <select id="durationSelect">
+            <option value="1">Last 24 Hours</option>
+            <option value="3">Last 3 Days</option>
+            <option value="7" selected>Last 7 Days</option>
+            <option value="14">Last 14 Days</option>
+          </select>
+          <button id="refreshBtn" class="btn">↻ Refresh</button>
+        </div>
+      </header>
+
+      <section class="kpis" id="kpis"></section>
+
+      <section class="panel">
+        <div class="panel-head"><h2 id="feedTitle">Top 20</h2><span id="loadState" class="pill">Ready</span></div>
+        <div id="videoGrid" class="video-grid"></div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

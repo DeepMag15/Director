@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trend Pulse | Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Orbitron:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="admin" class="simple-body">
+  <main class="simple-wrap">
+    <h1>Admin Control Center</h1>
+    <p class="sub">Restricted to approved admin emails only.</p>
+
+    <section class="admin-grid">
+      <article class="card">
+        <h2>Admin Access Emails (Database)</h2>
+        <ul id="adminEmails"></ul>
+      </article>
+
+      <article class="card">
+        <h2>User Management</h2>
+        <form id="addUserForm" class="inline-form">
+          <input id="newUserEmail" type="email" placeholder="new-user@email.com" required />
+          <button class="btn" type="submit">Add User</button>
+        </form>
+        <ul id="userList"></ul>
+      </article>
+
+      <article class="card">
+        <h2>API Key Management</h2>
+        <form id="apiForm" class="inline-form">
+          <input id="apiInput" type="text" placeholder="AIza..." required />
+          <button class="btn" type="submit">Save API Key</button>
+        </form>
+        <p id="apiStatus" class="msg"></p>
+      </article>
+
+      <article class="card">
+        <h2>Usage Analytics</h2>
+        <div id="usageStats" class="chips"></div>
+      </article>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trend Pulse | Login & Signup</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Orbitron:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="auth" class="auth-body">
+  <main class="auth-wrap">
+    <section class="auth-panel">
+      <h1><span>Trend</span>Pulse Access</h1>
+      <p>Login with email or continue with Google.</p>
+      <div class="tabs">
+        <button data-tab="login" class="active">Login</button>
+        <button data-tab="signup">Sign up</button>
+      </div>
+
+      <form id="loginForm" class="auth-form">
+        <label>Email
+          <input type="email" required placeholder="you@example.com" />
+        </label>
+        <label>Password
+          <input type="password" required placeholder="••••••••" />
+        </label>
+        <button type="submit" class="btn full">Login</button>
+        <button type="button" id="googleLogin" class="btn ghost full">Continue with Google</button>
+      </form>
+
+      <form id="signupForm" class="auth-form hidden">
+        <label>Full name
+          <input id="fullName" type="text" required placeholder="Your name" />
+        </label>
+        <label>Email
+          <input id="signupEmail" type="email" required placeholder="you@example.com" />
+        </label>
+        <label>Create a strong password
+          <input id="signupPassword" type="password" required placeholder="At least 8 chars, upper/lower/number/symbol" />
+        </label>
+        <button type="submit" class="btn full">Create Account</button>
+      </form>
+
+      <p id="authMessage" class="msg"></p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

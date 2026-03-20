@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trend Pulse | Settings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Orbitron:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="settings" class="simple-body">
+  <main class="simple-wrap">
+    <h1>Settings & Plan Usage</h1>
+    <div class="admin-grid">
+      <article class="card">
+        <h2>Profile</h2>
+        <p id="profileInfo">No active profile found.</p>
+      </article>
+      <article class="card">
+        <h2>Current Plan</h2>
+        <label class="switch-row">Plan type
+          <select id="planSelect">
+            <option value="normal">Normal (3 refresh/day)</option>
+            <option value="pro">Pro (6 refresh/day)</option>
+          </select>
+        </label>
+      </article>
+      <article class="card">
+        <h2>Remaining Refreshes Today</h2>
+        <p id="refreshInfo"></p>
+      </article>
+      <article class="card">
+        <h2>Bookmarks</h2>
+        <ul id="bookmarkList"></ul>
+      </article>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
